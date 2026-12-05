@@ -1,0 +1,13 @@
+{
+  "name": "ramon-skills",
+  "owner": {
+    "name": "ramondw2000"
+  },
+  "plugins": [
+    {
+      "name": "ramon-skills",
+      "source": "./",
+      "description": "Ramon's portable Claude Code skills. Every folder under skills/ is included."
+    }
+  ]
+}
