@@ -51,12 +51,12 @@ every folder in `skills/` that has a `SKILL.md`.
 
 | Skill | Use it for | Origin |
 |---|---|---|
-| `blast-radius` | What a change could break outside the diff, proven by running code | Others (original source not recorded) |
-| `how` | How a part of a codebase works, or where new code should live | Others (original source not recorded) |
+| `blast-radius` | What a change could break outside the diff, proven by running code | Lauren (poteto) |
+| `how` | How a part of a codebase works, or where new code should live | Lauren (poteto) |
 | `ce-noslop` | Rewriting or checking prose for AI tells while keeping every fact | Every |
 | `unslop` | Looser rewrite that cuts AI patterns and adds voice | Others (original source not recorded) |
 | `humanize-copy` | User-facing copy with zero em-dashes | Mine |
-| `bro` | Restating the last answer in plain words | Others (original source not recorded) |
+| `bro` | Restating the last answer in plain words | Lauren (poteto) |
 | `award-review` | Scoring a website like an Awwwards jury | Mine, drafted with Claude |
 | `web-design-guidelines` | Reviewing UI code against Vercel's Web Interface Guidelines | Vercel Labs |
 | `frontend-design` | Design direction for new UI | Anthropic |
@@ -71,14 +71,16 @@ The `skills/` folder is the source of truth; this table is a summary.
 - **From others, source and license known:** `frontend-design` (Anthropic,
   Apache-2.0), `web-design-guidelines` (Vercel Labs, MIT) and `ce-noslop`
   (Every, MIT). Each keeps its license file in its folder.
-- **From others, original source not recorded:** `how`, `blast-radius`,
-  `unslop` and `bro`. I copied them in without noting where they came from,
-  so I can't name the authors or their licenses. Treat them as not mine.
+- **From Lauren ([poteto](https://github.com/poteto)):** `how`, `blast-radius`
+  and `bro`. I copied them in without keeping her license file, so I don't
+  know which license they're under. Treat them as hers, not mine.
+- **From others, original source not recorded:** `unslop`. I can't name the
+  author or the license. Treat it as not mine.
 
 ## Licenses
 
 The [LICENSE](LICENSE) file (MIT) covers only my own skills and the repo's
 scripts. Skills from others stay under their authors' terms: the license file
-in each folder where one exists. The four skills with no recorded source have
-no license information here, so check with the original authors before
-reusing or redistributing them.
+in each folder where one exists. `how`, `blast-radius`, `bro` and `unslop` have
+no license information here, so check with their authors before reusing or
+redistributing them.
