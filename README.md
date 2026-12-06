@@ -1,7 +1,9 @@
 # claude-skills
 
-My Claude Code skills, kept in one place so any project can use them.
-Every folder under [`skills/`](skills/) is one skill.
+A collection of Claude Code skills, kept in one place so my projects can use
+them. Every folder under [`skills/`](skills/) is one skill. A few are mine;
+most were written by other people and copied here. See [Credits](#credits)
+for who made what.
 
 ## Use them in a project
 
@@ -47,23 +49,36 @@ every folder in `skills/` that has a `SKILL.md`.
 
 ## What's in here
 
-| Skill | Use it for |
-|---|---|
-| `blast-radius` | What a change could break outside the diff, proven by running code |
-| `how` | How a part of a codebase works, or where new code should live |
-| `ce-noslop` | Rewriting or checking prose for AI tells while keeping every fact |
-| `unslop` | Looser rewrite that cuts AI patterns and adds voice |
-| `humanize-copy` | User-facing copy with zero em-dashes |
-| `bro` | Restating the last answer in plain words |
-| `award-review` | Scoring a website like an Awwwards jury |
-| `web-design-guidelines` | Reviewing UI code against Vercel's Web Interface Guidelines |
-| `frontend-design` | Design direction for new UI |
-| `cpm` | Commit, merge into the main branch, push both |
+| Skill | Use it for | Origin |
+|---|---|---|
+| `blast-radius` | What a change could break outside the diff, proven by running code | Others (original source not recorded) |
+| `how` | How a part of a codebase works, or where new code should live | Others (original source not recorded) |
+| `ce-noslop` | Rewriting or checking prose for AI tells while keeping every fact | Every |
+| `unslop` | Looser rewrite that cuts AI patterns and adds voice | Others (original source not recorded) |
+| `humanize-copy` | User-facing copy with zero em-dashes | Mine |
+| `bro` | Restating the last answer in plain words | Others (original source not recorded) |
+| `award-review` | Scoring a website like an Awwwards jury | Mine, drafted with Claude |
+| `web-design-guidelines` | Reviewing UI code against Vercel's Web Interface Guidelines | Vercel Labs |
+| `frontend-design` | Design direction for new UI | Anthropic |
+| `cpm` | Commit, merge into the main branch, push both | Mine |
 
 The `skills/` folder is the source of truth; this table is a summary.
 
+## Credits
+
+- **Mine:** `cpm`, `humanize-copy`, and `award-review` (I had Claude draft
+  this one because no existing skill fit).
+- **From others, source and license known:** `frontend-design` (Anthropic,
+  Apache-2.0), `web-design-guidelines` (Vercel Labs, MIT) and `ce-noslop`
+  (Every, MIT). Each keeps its license file in its folder.
+- **From others, original source not recorded:** `how`, `blast-radius`,
+  `unslop` and `bro`. I copied them in without noting where they came from,
+  so I can't name the authors or their licenses. Treat them as not mine.
+
 ## Licenses
 
-My own skills are MIT ([LICENSE](LICENSE)). Three come from elsewhere and
-keep their own license file in their folder: `frontend-design` (Anthropic,
-Apache-2.0), `web-design-guidelines` (Vercel Labs, MIT) and `ce-noslop` (MIT).
+The [LICENSE](LICENSE) file (MIT) covers only my own skills and the repo's
+scripts. Skills from others stay under their authors' terms: the license file
+in each folder where one exists. The four skills with no recorded source have
+no license information here, so check with the original authors before
+reusing or redistributing them.

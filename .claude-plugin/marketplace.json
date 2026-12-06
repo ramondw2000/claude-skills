@@ -7,7 +7,7 @@
     {
       "name": "ramon-skills",
       "source": "./",
-      "description": "Ramon's portable Claude Code skills. Every folder under skills/ is included."
+      "description": "A collection of Claude Code skills, some mine and most from others. Every folder under skills/ is included."
     }
   ]
 }
