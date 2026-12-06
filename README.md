@@ -54,7 +54,7 @@ every folder in `skills/` that has a `SKILL.md`.
 | `blast-radius` | What a change could break outside the diff, proven by running code | Lauren (poteto) |
 | `how` | How a part of a codebase works, or where new code should live | Lauren (poteto) |
 | `ce-noslop` | Rewriting or checking prose for AI tells while keeping every fact | Every |
-| `unslop` | Looser rewrite that cuts AI patterns and adds voice | Others (original source not recorded) |
+| `unslop` | Looser rewrite that cuts AI patterns and adds voice | Lauren (poteto) |
 | `humanize-copy` | User-facing copy with zero em-dashes | Mine |
 | `bro` | Restating the last answer in plain words | Lauren (poteto) |
 | `award-review` | Scoring a website like an Awwwards jury | Mine, drafted with Claude |
@@ -71,12 +71,13 @@ The `skills/` folder is the source of truth; this table is a summary.
 - **From others, source and license known:** `frontend-design` (Anthropic,
   Apache-2.0), `web-design-guidelines` (Vercel Labs, MIT) and `ce-noslop`
   (Every, MIT). Each keeps its license file in its folder.
-- **From Lauren ([poteto](https://github.com/poteto)):** `how`, `blast-radius`
-  and `bro`. I copied them in without keeping her license file, so I don't
-  know which license they're under, or which of her repos each came from.
+- **From Lauren ([poteto](https://github.com/poteto)):** `how`, `blast-radius`,
+  `bro` and `unslop`. `unslop` matches
+  [`pstack/skills/unslop`](https://github.com/poteto/plugins/tree/main/pstack/skills)
+  in her `plugins` repo byte for byte (apart from a trailing newline). `how`
+  matches it except for the default model names. I copied them in without
+  keeping her license file, so I don't know which license they're under.
   Treat them as hers, not mine.
-- **From others, original source not recorded:** `unslop`. I can't name the
-  author or the license. Treat it as not mine.
 
 ## Licenses
 
