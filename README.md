@@ -77,13 +77,13 @@ The `skills/` folder is the source of truth; this table is a summary.
     (MIT, Copyright 2026 Lauren Tan). `unslop` matches it byte for byte
     (apart from a trailing newline); `how` matches except for the default
     model names. Each keeps her license file in its folder.
-  - `blast-radius` and `bro`: I'm told these are hers, but I couldn't find
-    them in `pstack`, so I don't know their exact source or license.
+  - `blast-radius` and `bro` are also hers. I couldn't find them in
+    `pstack`, so I don't have their license file; check with her before
+    reusing or redistributing them.
 
 ## Licenses
 
 The [LICENSE](LICENSE) file (MIT) covers only my own skills and the repo's
 scripts. Skills from others stay under their authors' terms: the license file
 in each folder where one exists. `blast-radius` and `bro` have no license
-information here, so check with their author before reusing or
-redistributing them.
+information here.
