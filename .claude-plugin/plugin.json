@@ -1,10 +1,9 @@
 {
   "name": "ramon-skills",
-  "description": "Ramon's portable Claude Code skills: code walkthroughs, blast-radius checks, plain-writing editors, design reviews and a commit-push-merge flow.",
+  "description": "A collection of Claude Code skills, some mine and most from others: code walkthroughs, blast-radius checks, plain-writing editors, design reviews and a commit-push-merge flow.",
   "author": {
     "name": "ramondw2000"
   },
   "homepage": "https://github.com/ramondw2000/claude-skills",
-  "repository": "https://github.com/ramondw2000/claude-skills",
-  "license": "MIT"
+  "repository": "https://github.com/ramondw2000/claude-skills"
 }
