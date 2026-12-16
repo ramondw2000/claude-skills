@@ -61,13 +61,17 @@ every folder in `skills/` that has a `SKILL.md`.
 | `web-design-guidelines` | Reviewing UI code against Vercel's Web Interface Guidelines | Vercel Labs |
 | `frontend-design` | Design direction for new UI | Anthropic |
 | `cpm` | Commit, merge into the main branch, push both | Mine |
+| `setup-whats-next` | Setting up the "what's next" notes of a project, once | Mine, drafted with Claude |
+| `whats-next` | Where we left off and what to do next, from those notes | Mine, drafted with Claude |
+| `update-whats-next` | Bringing those notes up to date at the end of a session | Mine, drafted with Claude |
 
 The `skills/` folder is the source of truth; this table is a summary.
 
 ## Credits
 
-- **Mine:** `cpm`, `humanize-copy`, and `award-review` (I had Claude draft
-  this one because no existing skill fit).
+- **Mine:** `cpm`, `humanize-copy`, `award-review` (I had Claude draft
+  this one because no existing skill fit), and `setup-whats-next`,
+  `whats-next` and `update-whats-next` (also drafted with Claude).
 - **From others, source and license known:** `frontend-design` (Anthropic,
   Apache-2.0), `web-design-guidelines` (Vercel Labs, MIT) and `ce-noslop`
   (Every, MIT). Each keeps its license file in its folder.
