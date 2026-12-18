@@ -60,15 +60,33 @@ below 6 has visible gaps. Be honest: most good personal sites land 5.5 to
 
 ## Process
 
+**Scope.** Unless the user names a single page, the review covers the whole
+site: every public page, not a sample. Build the page list first from the
+sitemap (`/sitemap.xml`), the main navigation, pagination (page 2+ of any
+list) and pages linked only from other pages (unlisted pages, demos), and
+every language version. Every item on the list gets checked; if something is
+skipped, the report says so.
+
 1. **Look at it like a juror.** Use the live site if reachable, otherwise
-   start it with the `run-site` skill. With the Playwright MCP tools, visit
-   the home page and the main public pages (portfolio, a project page, CV,
-   about/architecture) at desktop (1440 wide) and mobile (390 wide). Take
-   screenshots and actually look at them. Note the first five seconds on the
-   home page: what is the first impression?
+   start it with the `run-site` skill. Use a fresh visitor browser context,
+   not a logged-in or admin session, which shows UI visitors never see
+   (Playwright `browser.newContext()` from `browser_run_code_unsafe` works).
+   First run an automated sweep of every page in the list at 1440 and 390
+   wide: HTTP status, console errors, failed requests (4xx/5xx), broken
+   images, missing alt, horizontal overflow at 390, h1 count and response
+   time. Scroll each page first so lazy-loaded images load. Then take
+   full-page screenshots and actually look at every page at both widths, and
+   at least the main page types in dark mode if the site has a theme switch.
+   Note the first five seconds on the home page in a fresh session (intro or
+   boot screens included): what is the first impression?
 2. **Use it.** Click through the navigation, switch language, try keyboard
    Tab through the home page, hover interactive elements, check the console
-   for errors, note slow loads. Check `prefers-reduced-motion` handling if
+   for errors. Test each interactive control (language switch, search or
+   command menu, mobile menu, theme toggle, any demo or media player) by
+   hand with the browser tools. If a scripted click seems to do nothing,
+   retry by hand before calling it a bug (scripts often click before
+   hydration). Time the first request separately from later ones: one slow
+   cold hit is not a slow site. Check `prefers-reduced-motion` handling if
    there is motion.
 3. **Check causes in code** only for issues you saw, so each finding points
    to a file. For a usability/developer pass, the `web-design-guidelines`
@@ -79,6 +97,8 @@ below 6 has visible gaps. Be honest: most good personal sites land 5.5 to
 
 ```
 ## Award review: <site/page>, <date>
+
+Coverage: N pages (list, or "all sitemap URLs + ..."), widths, themes, languages; anything skipped and why.
 
 | Criterion | Weight | Score | Why (one line) |
 | Design     | 40% | x.x | ... |
