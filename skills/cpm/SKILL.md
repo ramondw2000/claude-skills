@@ -31,8 +31,9 @@ all three steps. Don't ask for confirmation first.
    `git merge --no-ff <work>` with the message `Merge <work>: <short summary>`.
 4. **Push both** branches.
 5. Switch back to the branch from step 1, so the repo is left where it was
-   found. Report the two commit hashes and that both pushes went through,
-   in a couple of lines.
+   found. Check that `git status -sb` shows the branch in sync with origin
+   before reporting. Report the two commit hashes and that both pushes went
+   through, in a couple of lines.
 
 ## Rules
 
@@ -43,5 +44,7 @@ all three steps. Don't ask for confirmation first.
 - End every message with the attribution trailer the session asks for, if any.
 - If a push hangs or fails with no error through the gh credential helper,
   push with the token inline instead and never print it:
-  `$t = gh auth token; git -c credential.helper= push "https://x-access-token:$t@github.com/<owner>/<repo>.git" <work> <main>; $t = $null`.
+  `$t = gh auth token; git -c credential.helper= push "https://x-access-token:$t@github.com/<owner>/<repo>.git" <work> <main>; git -c credential.helper= fetch "https://x-access-token:$t@github.com/<owner>/<repo>.git" "+refs/heads/<work>:refs/remotes/origin/<work>" "+refs/heads/<main>:refs/remotes/origin/<main>"; $t = $null`.
+  A push to a URL doesn't update `origin/*`, so without the fetch
+  `git status` reports the branches as ahead.
 - If the merge conflicts or a push is rejected, stop and report. Never force.
